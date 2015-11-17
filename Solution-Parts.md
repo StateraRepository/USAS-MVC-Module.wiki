@@ -1,4 +1,5 @@
-The solution is checked into the sitefinit_sample branch.
+The solution is checked into the sitefinity_sample branch
+[https://github.com/StateraRepository/USAS-MVC-Module/tree/sitefinity_sample](https://github.com/StateraRepository/USAS-MVC-Module/tree/sitefinity_sample)
 
 A brief info and links can be found on the topics below:
 
